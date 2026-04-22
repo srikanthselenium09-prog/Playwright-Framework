@@ -21,7 +21,12 @@ test('Login page Functionality for Test 3',{tag:['@Regression Testing']},async({
     const iframe = page.frameLocator('[class="demo-frame"]');
    await iframe.locator("[id='datepicker']").click();
     await iframe.locator("//a[text()='15']").click();
-    
+});
+test('Login page Functionality for Test 4',{tag:['@Regression Testing']},async({page}) =>{
+    await page.goto("https://jqueryui.com/datepicker/");
+    const iframe = page.frameLocator('[class="demo-frame"]');
+   await iframe.locator("[id='datepicker']").click();
+    await iframe.locator("//a[text()='15']").click();
 });
 
 // command to run the tags is in Terminal 
