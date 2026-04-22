@@ -1,0 +1,9 @@
+Dashboard logo is visibile
+OrangeHRM Logo is visibile
+Total number of menu items : 6
+Innter text value is : Sauce Labs Backpack
+Innter text value is : Sauce Labs Bike Light
+Innter text value is : Sauce Labs Bolt T-Shirt
+Innter text value is : Sauce Labs Fleece Jacket
+Innter text value is : Sauce Labs Onesie
+Innter text value is : Test.allTheThings() T-Shirt (Red)

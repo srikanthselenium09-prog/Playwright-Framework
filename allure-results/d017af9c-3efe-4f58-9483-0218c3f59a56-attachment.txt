@@ -1,0 +1,3 @@
+Dashboard logo is visibile
+OrangeHRM Logo is visibile
+Total number of menu items : 6
